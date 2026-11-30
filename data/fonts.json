@@ -247,5 +247,241 @@
     "note": "Basada en la caligrafía de Félix Rodríguez.",
     "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÉÍÓÚÑáéíóúñü¿¡.,:;!?()\"'-–—/&@#%+*=$€",
     "charset": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ\\_`abcdefghijklmnopqrstuvwxyz|¡¨°²³´¹¼½¾¿ÀÁÈÉÌÍÑÒÓÙÚàáèéìíïñòóùúü˜–—‚“”‰⁄€−"
+  },
+  {
+    "id": "018",
+    "name": "Ablanda",
+    "family": "Ablanda",
+    "file": "/fonts/Ablanda-Regular.otf",
+    "web": "/fonts/web/ablanda-regular.woff2",
+    "type": "Caligráfica / Display",
+    "year": "2026",
+    "authors": [
+      "Leonel G. Caceres Franco"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789Ññ¿¡.,:;!?()-/&@#%+*=$€",
+    "charset": "!#$%&()*+,-./0123456789:;=?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]_abcdefghijklmnopqrstuvwxyz{}~¡¢«®°±»¿Ññ‘’“”‹›€™"
+  },
+  {
+    "id": "019",
+    "name": "Cursiva Manuscrita",
+    "family": "CursivaManuscrita",
+    "file": "/fonts/CursivaManuscrita.otf",
+    "web": "/fonts/web/cursivamanuscrita.woff2",
+    "type": "Script / Caligráfica",
+    "year": "2026",
+    "authors": [
+      "Bruno Lopez"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789Ññ¿¡.,:;!?()-&@%",
+    "charset": "!%&(),-.0123456789:;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[]_abcdefghijklmnopqrstuvwxyz{}¡¿Ññ"
+  },
+  {
+    "id": "020",
+    "name": "El Porvenir",
+    "family": "ElPorvenir",
+    "file": "/fonts/ELPORVENIR 3.0.otf",
+    "web": "/fonts/web/elporvenir-3-0.woff2",
+    "type": "Slab Serif / Display",
+    "year": "2026",
+    "authors": [
+      "Richard Gonzales"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÉÍÓÚÑÜáéíóúñü.,:;!?()'-/&@#%+=$",
+    "charset": "!#$%&'()+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]_abcdefghijklmnopqrstuvwxyz{}­ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖ×ØÙÚÛÜÝàáâãäåçèéêëìíîïñòóôõö÷øùúûüýÿŸ‘’"
+  },
+  {
+    "id": "021",
+    "name": "Hermita",
+    "family": "Hermita",
+    "file": "/fonts/Hermita-Regular.otf",
+    "web": "/fonts/web/hermita-regular.woff2",
+    "type": "Serif",
+    "year": "2026",
+    "authors": [
+      "María José Mejía"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,:;!?()-/%=",
+    "charset": "!%(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZ_abcdefghijklmnopqrstuvwxyz"
+  },
+  {
+    "id": "022",
+    "name": "Japucamba",
+    "family": "Japucamba",
+    "file": "/fonts/JAPUCAMBAPRUEBA2.otf",
+    "web": "/fonts/web/japucambaprueba2.woff2",
+    "type": "Script",
+    "year": "2026",
+    "authors": [
+      "Rosario Padilla"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÉÍÓÚÑÜáéíóúñü¿¡.,:;!?()\"'-/&@#%+*=$€",
+    "charset": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~¡£¥§¨©«­®°±´¸»¿ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖ×ØÙÚÛÜÝàáâãäåçèéêëìíîïñòóôõö÷øùúûüýÿĐŁœŠŸŽȼˆˇ‘’“”†‡•…‰‹›€™"
+  },
+  {
+    "id": "023",
+    "name": "Kaluyos",
+    "family": "Kaluyos",
+    "file": "/fonts/KALUYOS REGULAR.otf",
+    "web": "/fonts/web/kaluyos-regular.woff2",
+    "type": "Script",
+    "year": "2026",
+    "authors": [
+      "Bruno Velasquez"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÉÍÓÚÑÜáéíóúñü¿¡.,:;!?()\"'-–—/&@#%+*=$€",
+    "charset": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~¡¢£¤¥¦§¨©«¬­®¯°±´¶·¸»¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĀāĂăĄąĆćČčĎďĐđĒēĖėĘęĚěĢģĪīĮįĶķĹĺĻļĽľŁłŃńŅņŇňŊŋŌōŐőŒœŔŕŖŗŘřŚśŞşŠšŢţŤťŦŧŪūŮůŰűŲųŴŵŶŷŸŹźŻżŽžˆˇ˘˙˚˛˜˝̵̷̸̧̨̦̀́̂̃̄̆̇̈̊̋̌̒ẀẁẂẃẄẅỲỳ–—‘’‚“”„†‡•…‰‹›⁄€™∂∅∏∑−√∞∫≈≠≤≥◊"
+  },
+  {
+    "id": "024",
+    "name": "Nativa",
+    "family": "Nativa",
+    "file": "/fonts/Nativa-Regular.ttf",
+    "web": "/fonts/web/nativa-regular.woff2",
+    "type": "Fantasía",
+    "year": "2026",
+    "authors": [
+      "María René Medrano"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÁÉÍÓÚÑáéíóúñ¿¡.,:;!?\"'",
+    "charset": "!\"',.:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz¡¿ÁÉÍÑÓÚáéíñóú‘’‚“”„"
+  },
+  {
+    "id": "025",
+    "name": "Newtitulartroy",
+    "family": "Newtitulartroy",
+    "file": "/fonts/Newtitulartroy.otf",
+    "web": "/fonts/web/newtitulartroy.woff2",
+    "type": "Serif ornamental / Display",
+    "year": "2026",
+    "authors": [
+      "JorgeCarlos Eyzaguirre Ortiz"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÉÍÓÚÑÜáéíóúñü¿¡.,:;!?()\"'-/&@#%+*=$€",
+    "charset": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]_abcdefghijklmnopqrstuvwxyz{}~¡¢£¥©­¿ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖ×ØÙÚÛÜÝàáâãäåçèéêëìíîïñòóôõöøùúûüýÿŸ‘’“”€™"
+  },
+  {
+    "id": "026",
+    "name": "Osman 1981",
+    "family": "Osman1981",
+    "file": "/fonts/Osman1981.otf",
+    "web": "/fonts/web/osman1981.woff2",
+    "type": "Blackletter",
+    "year": "2026",
+    "authors": [
+      "Daniel Fleig"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÉÍÓÚÑÜáéíóúñü¿¡.,:;!?()-/&@#%+*",
+    "charset": "!#%&()*+,-./0123456789:;<>?@ABCDEFGIJKLMNOPQRSTUVWXYZ[\\]_abcdefghijklmnopqrstuvwxyz{}¡­¿ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÖØÙÚÛÜÝàáâãäåçèéêëìíîïñòóôõö÷øùúûüýÿŸ"
+  },
+  {
+    "id": "027",
+    "name": "Para Ellas",
+    "family": "ParaEllas",
+    "file": "/fonts/Para Ellas.otf",
+    "web": "/fonts/web/para-ellas.woff2",
+    "type": "Script",
+    "year": "2026",
+    "authors": [
+      "Carolina Inchausti"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÉÍÓÚÑÜáéíóúñü¿¡.,:;!?()-/&%$",
+    "charset": "!$%&(),-./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz¡­·¿ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝàáâäãåçèéêëìíîïñòóôõöøùúûüýÿŸ“”"
+  },
+  {
+    "id": "028",
+    "name": "Pergamine",
+    "family": "Pergamine",
+    "file": "/fonts/Pergamine-Regular.otf",
+    "web": "/fonts/web/pergamine-regular.woff2",
+    "type": "Serif / Editorial",
+    "year": "2026",
+    "authors": [
+      "María Belen Silva"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÁÉÍÓÚÑáéíóúñ¿¡.,:;!?\"'",
+    "charset": "!\"',.:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz¡¨¿ÁÉÍÑÓÚáéíñóú̃‘’‚“”„"
+  },
+  {
+    "id": "029",
+    "name": "New Font",
+    "family": "NewFont",
+    "file": "/fonts/PoppysFont-Regular.otf",
+    "web": "/fonts/web/poppysfont-regular.woff2",
+    "type": "Stencil / Display",
+    "year": "2026",
+    "authors": [],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789¿¡.,:;!?()\"'-–—/#*",
+    "charset": "!\"#'()*,-./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_abcdefghijklmnopqrstuvwxyz{}¡«·»¿–—‘’‚“”„•…‹›"
+  },
+  {
+    "id": "030",
+    "name": "Rodrigo Font 2",
+    "family": "RodrigoFont2",
+    "file": "/fonts/RodrigoFont2-Regular.ttf",
+    "web": "/fonts/web/rodrigofont2-regular.woff2",
+    "type": "Display / Condensada",
+    "year": "2026",
+    "authors": [
+      "Rodrigo Claros"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÉÜéü.,;!?-+",
+    "charset": "!+,-.0123456789;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÀÄÉËÒÔÖÜàäéëòôöü"
+  },
+  {
+    "id": "031",
+    "name": "Squarefont",
+    "family": "Squarefont",
+    "file": "/fonts/Squarefont.otf",
+    "web": "/fonts/web/squarefont.woff2",
+    "type": "Serif decorativa / Display",
+    "year": "2026",
+    "authors": [],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÉÍÓÚÑÜáéíóúñü.,:;-",
+    "charset": ",-.0123456789:;ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz­ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝàáâäãåçèéêëìíîïñòóôõöøùúûüýÿŸ"
+  },
+  {
+    "id": "032",
+    "name": "The Rusky",
+    "family": "TheRusky",
+    "file": "/fonts/TheRusky.otf",
+    "web": "/fonts/web/therusky.woff2",
+    "type": "Fantasía",
+    "year": "2026",
+    "authors": [
+      "Angel Romanov"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÉÍÓÚÑÜáéíóúñü.,:;()\"'-/%+",
+    "charset": "\"%'()+,-./0123456789:;<>ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_abcdefghijklmnopqrstuvwxyz{}­ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝàáâäåçèéêëìíîïñòóôö÷øùúûüýÿŸ‘’“”"
+  },
+  {
+    "id": "033",
+    "name": "Veloura",
+    "family": "Veloura",
+    "file": "/fonts/VELOURA.otf",
+    "web": "/fonts/web/veloura.woff2",
+    "type": "Script",
+    "year": "2026",
+    "authors": [
+      "Ariane Camacho"
+    ],
+    "note": "",
+    "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÁÉÍÓÚÑÜáéíóúñü¿.,:;!?-/@",
+    "charset": "!,-./0123456789:;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ\\_abcdefghijklmnopqrstuvwxyz­¿ÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝàáâãäåçèéêëìíîïñòóôöøùúûüýÿŸ"
   }
 ]
