@@ -4,10 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/sincronizar-fuentes.mjs && next build",
     "start": "next start",
     "agregar": "node scripts/agregar-fuente.mjs",
-    "verificar": "node scripts/verificar.mjs"
+    "verificar": "node scripts/sincronizar-fuentes.mjs && node scripts/verificar.mjs"
   },
   "engines": {
     "node": ">=18.18.0"
