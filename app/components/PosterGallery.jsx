@@ -26,10 +26,6 @@ export default function PosterGallery() {
           </a>
         ))}
       </div>
-      <div className="poster-download">
-        <span>SELECCIÓN COMPLETA</span>
-        <a href="/seleccionados.pdf" target="_blank" rel="noopener noreferrer">VER / DESCARGAR PDF ↗</a>
-      </div>
     </section>
   )
 }
