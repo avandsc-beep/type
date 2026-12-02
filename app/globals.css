@@ -221,3 +221,8 @@ section[id]{scroll-margin-top:52px}
 .poster-download a{border-bottom:1px solid currentColor;padding:4px 0}
 @media(max-width:900px){.poster-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.poster-gallery-intro{grid-template-columns:1fr;gap:20px}.poster-gallery-intro p{justify-self:start}.poster-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}.poster-download{align-items:flex-start;flex-direction:column;gap:12px}}
+
+
+/* 12. Producción personal — sección independiente de Rescate Tipográfico */
+.personal-gallery{background:#e7e5df}
+.personal-gallery .poster-gallery-intro h2{font-family:Arial,Helvetica,sans-serif;font-weight:500;letter-spacing:-.075em}
