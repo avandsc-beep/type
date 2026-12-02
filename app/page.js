@@ -19,6 +19,7 @@ export default function Home() {
           <a href="#archive" data-cursor="VER">ARCHIVO</a>
           <a href="#experiment" data-cursor="PROBAR">EXPERIMENTAR</a>
           <a href="#academy" data-cursor="ACADEMIA">ACADEMIA</a>
+          <a href="#juegos" data-cursor="JUGAR">JUEGOS</a>
           <a href="#carteles" data-cursor="CARTELES">RESCATE</a>
           <a href="#produccion-personal" data-cursor="PRODUCCIÓN">PRODUCCIÓN</a>
           <a href="#about" data-cursor="AVAND">AVAND</a>
@@ -86,11 +87,27 @@ export default function Home() {
             <span>EXPLORANDO LETRAS</span>
           </div>
           <div className="academy-grid">
-            <h2 id="academy-title">APRENDER<br />TAMBIÉN<br />ES HACER.</h2>
+            <h2 id="academy-title">EXPLORANDO<br />LETRAS.</h2>
             <div>
-              <p>Un espacio de exploración tipográfica para estudiantes y diseñadores. Ejercicios, experimentos y herramientas para comprender las letras haciéndolas.</p>
-              <a className="academy-link" href={ACADEMY_URL} target="_blank" rel="noopener noreferrer" data-cursor="EXPLORAR">
-                EXPLORAR ACADEMIA<span className="sr-only"> (se abre en otra pestaña)</span> ↗
+              <p>Explorando Letras es un espacio de aprendizaje y experimentación para descubrir la tipografía desde la práctica. A través de ejercicios y exploraciones, podrás observar, construir y transformar letras, desarrollando tu mirada y tus recursos como diseñador.</p>
+              <a className="academy-link" href={ACADEMY_URL} target="_blank" rel="noopener noreferrer" data-cursor="EMPEZAR">
+                EMPIEZA A EXPLORAR<span className="sr-only"> (se abre en otra pestaña)</span> ↗
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section id="juegos" className="academy games" aria-labelledby="games-title">
+          <div className="section-head">
+            <span>JUEGOS TIPOGRÁFICOS</span>
+            <span>OBSERVA · JUEGA · RESUELVE</span>
+          </div>
+          <div className="academy-grid">
+            <h2 id="games-title">JUEGA<br />CON LAS<br />LETRAS.</h2>
+            <div>
+              <p>La tipografía también se aprende jugando. Pon a prueba tu atención, reconoce formas, encuentra relaciones y desafía tu rapidez visual con Tipomanía. ¿Cuánto puedes resolver sin equivocarte? Entra, juega y supera tu propio récord.</p>
+              <a className="academy-link" href="https://tipomania.vercel.app/" target="_blank" rel="noopener noreferrer" data-cursor="JUGAR">
+                ACEPTA EL RETO<span className="sr-only"> (se abre en otra pestaña)</span> ↗
               </a>
             </div>
           </div>
