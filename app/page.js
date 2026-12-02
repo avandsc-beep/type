@@ -89,9 +89,15 @@ export default function Home() {
           <div className="academy-grid">
             <h2 id="academy-title">EXPLORANDO<br />LETRAS.</h2>
             <div>
-              <p>Explorando Letras es un espacio de aprendizaje y experimentación para descubrir la tipografía desde la práctica. A través de ejercicios y exploraciones, podrás observar, construir y transformar letras, desarrollando tu mirada y tus recursos como diseñador.</p>
-              <a className="academy-link" href={ACADEMY_URL} target="_blank" rel="noopener noreferrer" data-cursor="EMPEZAR">
-                EMPIEZA A EXPLORAR<span className="sr-only"> (se abre en otra pestaña)</span> ↗
+              <h3>¿Qué es Explorando Letras?</h3>
+              <p>Es un proyecto para guardar la memoria de las letras hechas a mano que hay en la ciudad: carteles antiguos, nombres de negocios pintados a mano y avisos escritos en las paredes. Con el tiempo se van perdiendo, así que las estamos fotografiando y guardando en un archivo antes de que desaparezcan.</p>
+              <h3>¿Qué podés hacer acá?</h3>
+              <ol>
+                <li>Mirar todo lo que ya se registró, en la galería de fotos o en el mapa.</li>
+                <li>Si querés, podés sumar tus propias fotos. Para eso hace falta crear una cuenta gratis: tocá “Registrar” abajo cuando quieras empezar.</li>
+              </ol>
+              <a className="academy-link" href={ACADEMY_URL} target="_blank" rel="noopener noreferrer" data-cursor="EXPLORAR">
+                EXPLORÁ EL ARCHIVO<span className="sr-only"> (se abre en otra pestaña)</span> ↗
               </a>
             </div>
           </div>
