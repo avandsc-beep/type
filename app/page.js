@@ -5,6 +5,7 @@ import Archive from './components/Archive'
 import Tester from './components/Tester'
 import LetterSpecimen from './components/LetterSpecimen'
 import PosterGallery from './components/PosterGallery'
+import PersonalPosterGallery from './components/PersonalPosterGallery'
 
 export default function Home() {
   return (
@@ -18,7 +19,8 @@ export default function Home() {
           <a href="#archive" data-cursor="VER">ARCHIVO</a>
           <a href="#experiment" data-cursor="PROBAR">EXPERIMENTAR</a>
           <a href="#academy" data-cursor="ACADEMIA">ACADEMIA</a>
-          <a href="#carteles" data-cursor="CARTELES">CARTELES</a>
+          <a href="#carteles" data-cursor="CARTELES">RESCATE</a>
+          <a href="#produccion-personal" data-cursor="PRODUCCIÓN">PRODUCCIÓN</a>
           <a href="#about" data-cursor="AVAND">AVAND</a>
         </nav>
         <span className="open-tag">USO ABIERTO</span>
@@ -70,6 +72,7 @@ export default function Home() {
         </section>
 
         <PosterGallery />
+        <PersonalPosterGallery />
 
         <Tester />
 
