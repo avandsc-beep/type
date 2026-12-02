@@ -29,8 +29,8 @@ export default function Home() {
       <main>
         <section id="archive" className="archive" aria-labelledby="archive-title">
           <div className="section-head">
-            <span>ARCHIVO TIPOGRÁFICO</span>
-            <span>{fonts.length + 1} TIPOGRAFÍAS</span>
+            <span>AVAND / TYPE — ARCHIVO TIPOGRÁFICO</span>
+            <span>{fonts.length + 1} FUENTES · USO ABIERTO</span>
           </div>
 
           <div className="archive-intro">
@@ -39,8 +39,12 @@ export default function Home() {
               <h1 id="archive-title">A<br />letra<br />suelta</h1>
             </div>
             <div className="archive-manifest">
-              <p>Un espacio para pensar y construir letras.</p>
-              <small className="hover-only">PASA EL CURSOR SOBRE LA LÍNEA.</small>
+              <p>Tipografías para explorar, compartir y llevar a nuevos proyectos.</p>
+              <div className="archive-actions">
+                <a href="#experiment" data-cursor="PROBAR">PROBAR TIPOGRAFÍAS ↗</a>
+                <a href="#carteles" data-cursor="VER">VER PROYECTOS ↓</a>
+              </div>
+              <small className="hover-only">MUEVE EL CURSOR SOBRE LAS LETRAS.</small>
             </div>
           </div>
 
